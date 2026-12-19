@@ -1,0 +1,526 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+#it-specialties, #it-specialties * {
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif !important;
+}
+
+#it-specialties {
+  background: #f5f8fc;
+  padding: 65px 20px;
+  color: #172b4d;
+}
+
+#it-specialties .container {
+  max-width: 1120px;
+  margin: auto;
+}
+
+#it-specialties .intro {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+#it-specialties .tag {
+  display: inline-block;
+  background: #e5efff;
+  color: #2563eb;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 17px;
+}
+
+#it-specialties h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.2;
+  margin: 0 0 15px;
+  font-weight: 800;
+  color: #142747;
+}
+
+#it-specialties .intro p {
+  max-width: 680px;
+  margin: auto;
+  color: #687891;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+#it-specialties .university {
+  background: #fff;
+  border: 1px solid #e6edf5;
+  border-radius: 18px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  transition: .25s;
+}
+
+#it-specialties .university[open] {
+  border-color: #b9d0f5;
+  box-shadow: 0 12px 35px rgba(31, 75, 130, .07);
+}
+
+#it-specialties summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 23px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+#it-specialties summary::-webkit-details-marker {
+  display: none;
+}
+
+#it-specialties .uni-name {
+  font-size: 17px;
+  font-weight: 800;
+  color: #18345d;
+}
+
+#it-specialties .uni-city {
+  display: block;
+  color: #8492a8;
+  font-size: 12px;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+#it-specialties .arrow {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #edf4ff;
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  transition: .25s;
+}
+
+#it-specialties details[open] .arrow {
+  transform: rotate(180deg);
+  background: #2563eb;
+  color: white;
+}
+
+#it-specialties .programs {
+  padding: 0 26px 25px;
+  border-top: 1px solid #edf1f6;
+}
+
+#it-specialties .programs p {
+  color: #7b8ba2;
+  font-size: 13px;
+  margin: 20px 0 14px;
+}
+
+#it-specialties .program-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+#it-specialties .program {
+  padding: 13px 15px;
+  background: #f5f8fd;
+  border-radius: 10px;
+  color: #334967;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#it-specialties .program::before {
+  content: "↗";
+  color: #3978db;
+  font-weight: 800;
+  margin-right: 8px;
+}
+
+#it-specialties .uni-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+#it-specialties .uni-link:hover {
+  text-decoration: underline;
+}
+
+#it-specialties .note {
+  margin-top: 28px;
+  padding: 18px 20px;
+  background: #eaf1fb;
+  border-radius: 12px;
+  color: #61738e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media(max-width:650px) {
+  #it-specialties {
+    padding: 45px 14px;
+  }
+
+  #it-specialties summary {
+    padding: 19px 17px;
+  }
+
+  #it-specialties .uni-name {
+    font-size: 14px;
+  }
+
+  #it-specialties .programs {
+    padding: 0 17px 20px;
+  }
+
+  #it-specialties .program-list {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+<section id="it-specialties">
+<div class="container">
+
+  <div class="intro">
+    <span class="tag">БІЛІМ ЖӘНЕ БОЛАШАҚ</span>
+    <h1>Университет мамандықтары</h1>
+    <p>
+      Қазақстанның жетекші университеттеріндегі түрлі білім беру
+      бағдарламаларымен танысыңыз. Өзіңізге қызықты бағытты таңдап,
+      болашақ мамандығыңыз туралы ақпарат алыңыз.
+    </p>
+  </div>
+
+  <!-- ҚазҰУ -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Әл-Фараби атындағы Қазақ ұлттық университеті</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Педагогика және психология</div>
+        <div class="program">Физикалық мәдениет және спорт</div>
+        <div class="program">Биология</div>
+        <div class="program">Биотехнология</div>
+        <div class="program">Химия</div>
+        <div class="program">Физика</div>
+        <div class="program">Математика</div>
+        <div class="program">Тарих</div>
+        <div class="program">Археология және этнология</div>
+        <div class="program">Философия</div>
+        <div class="program">Саясаттану</div>
+        <div class="program">Психология</div>
+        <div class="program">Әлеуметтану</div>
+        <div class="program">Халықаралық қатынастар</div>
+        <div class="program">Аймақтану</div>
+        <div class="program">Құқықтану</div>
+        <div class="program">Халықаралық құқық</div>
+        <div class="program">Экономика</div>
+        <div class="program">Менеджмент</div>
+        <div class="program">Қаржы</div>
+        <div class="program">Есеп және аудит</div>
+        <div class="program">Журналистика</div>
+        <div class="program">Қоғаммен байланыс</div>
+        <div class="program">Филология</div>
+        <div class="program">Аударма ісі</div>
+        <div class="program">Шетел филологиясы</div>
+        <div class="program">Туризм</div>
+        <div class="program">География</div>
+        <div class="program">Экология</div>
+        <div class="program">Гидрология</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Компьютерлік ғылымдар</div>
+        <div class="program">Жасанды интеллект технологиялары</div>
+        <div class="program">Ақпараттық қауіпсіздік жүйелері</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Электр энергетикасы</div>
+        <div class="program">Радиотехника, электроника және телекоммуникациялар</div>
+        <div class="program">Сәулет</div>
+        <div class="program">Геодезия және картография</div>
+        <div class="program">Құрылыс</div>
+        <div class="program">Стандарттау және сертификаттау</div>
+      </div>
+      <a class="uni-link" href="https://www.kaznu.kz" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- ЕҰУ -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Л.Н. Гумилев атындағы Еуразия ұлттық университеті</span>
+        <span class="uni-city">Астана қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Педагогика және психология</div>
+        <div class="program">Мектепке дейінгі оқыту және тәрбиелеу</div>
+        <div class="program">Дене шынықтыру және спорт</div>
+        <div class="program">Математика</div>
+        <div class="program">Физика</div>
+        <div class="program">Информатика</div>
+        <div class="program">География</div>
+        <div class="program">Қазақ тілі мен әдебиеті</div>
+        <div class="program">Орыс тілі мен әдебиеті</div>
+        <div class="program">Шетел тілі: екі шет тілі</div>
+        <div class="program">Әлеуметтік педагогика</div>
+        <div class="program">Графикалық дизайн</div>
+        <div class="program">Сәулеттік дизайн</div>
+        <div class="program">Баспа ісі</div>
+        <div class="program">Медиаөнер</div>
+        <div class="program">Философия</div>
+        <div class="program">Тарих</div>
+        <div class="program">Археология, этнология және антропология</div>
+        <div class="program">Түркітану</div>
+        <div class="program">Шығыстану</div>
+        <div class="program">Аударма ісі</div>
+        <div class="program">Қазақ филологиясы</div>
+        <div class="program">Әлеуметтану</div>
+        <div class="program">Мәдениеттану</div>
+        <div class="program">Саясаттану</div>
+        <div class="program">Халықаралық қатынастар</div>
+        <div class="program">Психология</div>
+        <div class="program">Журналистика</div>
+        <div class="program">Цифрлық медианы басқару</div>
+        <div class="program">Спорт журналистикасы</div>
+        <div class="program">Қоғаммен байланыс</div>
+        <div class="program">Менеджмент</div>
+        <div class="program">Экономика</div>
+        <div class="program">Кәсіпкерлік және бизнес экономикасы</div>
+        <div class="program">Есеп және аудит</div>
+        <div class="program">Мемлекеттік аудит</div>
+        <div class="program">Қаржы</div>
+        <div class="program">Құқықтану</div>
+        <div class="program">Халықаралық құқық</div>
+        <div class="program">Биология</div>
+        <div class="program">Биотехнология</div>
+        <div class="program">Экология және табиғатты пайдалану</div>
+        <div class="program">География</div>
+        <div class="program">Гидрология</div>
+        <div class="program">Қолданбалы химия</div>
+        <div class="program">Ядролық физика</div>
+        <div class="program">Статистика</div>
+        <div class="program">Механика</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Есептеу техникасы және бағдарламалық қамтамасыз ету</div>
+        <div class="program">Жасанды интеллект технологиялары</div>
+        <div class="program">Криптология</div>
+        <div class="program">Электр энергетикасы</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Көлік техникасы және технологиялары</div>
+        <div class="program">Ғарыштық техника және технологиялар</div>
+        <div class="program">Сәулет</div>
+        <div class="program">Геодезия және картография</div>
+        <div class="program">Қала құрылысын жоспарлау және кадастр</div>
+        <div class="program">Өнеркәсіптік және азаматтық құрылыс</div>
+        <div class="program">Туризм</div>
+        <div class="program">Қонақ үй бизнесі</div>
+        <div class="program">Логистика</div>
+        <div class="program">Әлеуметтік жұмыс</div>
+      </div>
+      <a class="uni-link" href="https://enu.kz" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- Satbayev -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Satbayev University</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Қолданбалы геология</div>
+        <div class="program">Инженерлік экология</div>
+        <div class="program">Сейсмология</div>
+        <div class="program">Мұнай-газ ісі</div>
+        <div class="program">Тау-кен ісі</div>
+        <div class="program">Геология және пайдалы қазбаларды барлау</div>
+        <div class="program">Металлургия</div>
+        <div class="program">Химиялық технология</div>
+        <div class="program">Негізгі өндіріс технологиясы және жаңа материалдар</div>
+        <div class="program">Газтурбиналық қондырғылар және компрессорлық станциялар</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Мехатроника және машина жасауды автоматтандыру</div>
+        <div class="program">Геодезия және картография</div>
+        <div class="program">Маркшейдерлік іс</div>
+        <div class="program">Электроника және электротехника</div>
+        <div class="program">BIM жобалау және құрылысты басқару</div>
+        <div class="program">Цифрлық энергетика</div>
+        <div class="program">Ядролық энергетика</div>
+        <div class="program">Машиналар мен жабдықтардың цифрлық мониторингі</div>
+        <div class="program">Дизайн және машина жасау технологиялары</div>
+        <div class="program">Инженерлік механика және модельдеу</div>
+        <div class="program">Биомедициналық инженерия</div>
+        <div class="program">Гидрогеология және инженерлік геология</div>
+        <div class="program">Робототехника және мехатроника</div>
+        <div class="program">Мұнай-газ және кен геофизикасы</div>
+        <div class="program">Энергетика</div>
+        <div class="program">Құрылыс инженериясы</div>
+        <div class="program">Тау-кен инженериясы</div>
+        <div class="program">Көлік инженериясы</div>
+        <div class="program">Телекоммуникация</div>
+        <div class="program">Computer Science</div>
+        <div class="program">Computer Science & AI Engineering</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Есептеу механикасы және жасанды интеллект</div>
+        <div class="program">Инновациялық цифрлық өнімдер мен қызметтер</div>
+        <div class="program">Математикалық экономика және деректерді талдау</div>
+        <div class="program">Қаржылық талдау</div>
+        <div class="program">Startup</div>
+      </div>
+      <a class="uni-link" href="https://satbayev.university/kk/entrant-guide" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- Astana IT -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Astana IT University</span>
+        <span class="uni-city">Астана қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Software Engineering</div>
+        <div class="program">Computer Science</div>
+        <div class="program">Big Data Analysis</div>
+        <div class="program">Mathematical and Computational Science</div>
+        <div class="program">Cybersecurity</div>
+        <div class="program">Smart Security Technologies</div>
+        <div class="program">Industrial Internet of Things</div>
+        <div class="program">Electronic Engineering</div>
+        <div class="program">Smart Technologies</div>
+        <div class="program">Digital Technologies in Nuclear Power Engineering</div>
+        <div class="program">IT Management</div>
+        <div class="program">IT Entrepreneurship</div>
+        <div class="program">AI Business</div>
+        <div class="program">Media Technologies</div>
+        <div class="program">Digital Journalism</div>
+        <div class="program">Digital Public Administration</div>
+        <div class="program">Digital Jurisprudence</div>
+      </div>
+      <a class="uni-link" href="https://astanait.edu.kz/en/bachelor" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- IITU -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Халықаралық ақпараттық технологиялар университеті (МУИТ)</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары:</p>
+      <div class="program-list">
+        <div class="program">Бизнес-журналистика, SMM & PR</div>
+        <div class="program">Цифрлық журналистика</div>
+        <div class="program">Халықаралық журналистика және интернет-қауіпсіздік</div>
+        <div class="program">Телерадиожурналистика</div>
+        <div class="program">Электрондық бизнес</div>
+        <div class="program">Инновациялық менеджмент</div>
+        <div class="program">Қаржылық инжиниринг</div>
+        <div class="program">Қаржылық технологиялар</div>
+        <div class="program">Компьютерлік ғылымдар</div>
+        <div class="program">Үлкен деректер аналитикасы</div>
+        <div class="program">Бизнес-талдау</div>
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Есептеу техникасы және бағдарламалық қамтамасыз ету</div>
+        <div class="program">Киберфизикалық жүйелер</div>
+        <div class="program">Деректер туралы ғылым және машиналық оқыту</div>
+        <div class="program">Желілік және жүйелік әкімшілік ету</div>
+        <div class="program">Бағдарламалық инженерия</div>
+        <div class="program">Деректер ғылымы</div>
+        <div class="program">Агроинформатика</div>
+        <div class="program">Иммерсивті технологиялар</div>
+        <div class="program">Бизнестегі ақпараттық технологиялар</div>
+        <div class="program">Жасанды интеллект</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Телекоммуникациялық жүйелер мен желілер</div>
+        <div class="program">Радиотехникалық ақпарат беру жүйелері</div>
+        <div class="program">Мобильді телекоммуникациялық технологиялар</div>
+        <div class="program">Компьютерлік қауіпсіздік</div>
+        <div class="program">Ақпаратты қорғаудың аппараттық құралдары</div>
+        <div class="program">Желілік қауіпсіздік</div>
+      </div>
+      <a class="uni-link" href="https://iitu.edu.kz/kk/applicants/bachelor/" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+  <!-- KBTU -->
+  <details class="university">
+    <summary>
+      <div>
+        <span class="uni-name">Қазақстан-Британ техникалық университеті (ҚБТУ)</span>
+        <span class="uni-city">Алматы қаласы</span>
+      </div>
+      <span class="arrow">⌄</span>
+    </summary>
+
+    <div class="programs">
+      <p>Білім беру бағдарламалары мен бағыттары:</p>
+      <div class="program-list">
+        <div class="program">Ақпараттық жүйелер</div>
+        <div class="program">Компьютерлік ғылымдар</div>
+        <div class="program">Деректер ғылымы және жасанды интеллект</div>
+        <div class="program">Ойын әзірлеу</div>
+        <div class="program">Ақпараттық технологиялар және цифрлық құқық</div>
+        <div class="program">Компьютерлік ғылымдар және есептеу экономикасы</div>
+        <div class="program">Мұнай-газ ісі</div>
+        <div class="program">Геология және пайдалы қазбаларды барлау</div>
+        <div class="program">Химиялық инженерия</div>
+        <div class="program">Химиялық технология</div>
+        <div class="program">Автоматтандыру және басқару</div>
+        <div class="program">Электр энергетикасы</div>
+        <div class="program">Математикалық және компьютерлік модельдеу</div>
+        <div class="program">Қаржы</div>
+        <div class="program">Экономика</div>
+        <div class="program">Менеджмент</div>
+        <div class="program">Кәсіпкерлік</div>
+        <div class="program">Халықаралық қатынастар</div>
+        <div class="program">Теңіз және көлік логистикасы</div>
+      </div>
+      <a class="uni-link" href="https://kbtu.edu.kz" target="_blank">Университет сайты →</a>
+    </div>
+  </details>
+
+</div>
+</section>

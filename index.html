@@ -4,51 +4,200 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Q-Test — онлайн тестілеу платформасы">
-    <title>Q-Test — Онлайн тестілеу</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/app.js" defer></script>
+    <title>Колледжден университетке</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="topbar">
-        <a class="brand" href="#" data-action="home">
-            <span class="brand-mark">Q</span>
-            Q-Test
+<header class="header">
+    <a href="#home" class="logo">KУ<span>.</span></a>
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#unt">ҰБТ</a>
+        <a href="#grant">Грант</a>
+        <a href="#universities">Университеттер</a>
+        <a href="#resources">Ресурстар</a>
+    </nav>
+    <a href="#test" class="header-btn">Тест тапсыру ↗</a>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <span class="eyebrow">БІЛІМ • МҮМКІНДІК • БОЛАШАҚ</span>
+        <h1>Колледжден<br>университетке.</h1>
+        <p>Жоғары білімге бастар жолыңды бүгіннен баста.
+        ҰБТ, мемлекеттік грант және университетке түсу
+        туралы қажетті ақпарат бір жерде.</p>
+        <a href="#unt" class="black-btn">Бастау <span>↗</span></a>
+        <div class="hero-note">01 — Жоғары білімге жаңа қадам</div>
+    </div>
+    <div class="hero-image">
+        <img src="c:\Users\user\Downloads\универ.webp"
+             alt="Университет ғимараты мен студенттер">
+    </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+    <span class="eyebrow">БІЗДІҢ МАҚСАТЫМЫЗ</span>
+    <h2>Келесі қадамыңды<br>сенімді жаса.</h2>
+    <p>Колледжді аяқтау — білім жолының соңы емес.
+    Бұл жоғары оқу орнында білім алуға және жаңа
+    мүмкіндіктерге жол ашатын маңызды кезең.</p>
+</section>
+
+<!-- UNT -->
+<section class="section" id="unt">
+    <div class="section-heading">
+        <span class="eyebrow">01 / ҰЛТТЫҚ БІРЫҢҒАЙ ТЕСТІЛЕУ</span>
+        <h2>ҰБТ туралы<br>білу қажет.</h2>
+    </div>
+
+    <div class="unt-layout">
+        <div class="unt-photo">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900"
+                 alt="Студенттің емтиханға дайындалуы">
+        </div>
+        <div class="info-list">
+            <div class="info-row">
+                <span>01</span>
+                <div><h3>Тіркелу</h3>
+                <p>ҰБТ-ға тіркелу мерзімі мен тәртібін біліңіз.</p>
+                <a href="https://app.testcenter.kz/auth" target="_blank">Тіркелу ↗</a></div>
+            </div>
+            <div class="info-row">
+                <span>02</span>
+                <div><h3>Пәндер</h3>
+                <p>Оқу бағыты мен түсу форматына сәйкес пәндерді анықтаңыз.</p>
+                <a href="https://testcenter.kz/" target="_blank">Пәндер туралы ↗</a></div>
+            </div>
+            <div class="info-row">
+                <span>03</span>
+                <div><h3>Дайындық</h3>
+                <p>Тест тапсырмалары мен дайындық ресурстарын пайдаланыңыз.</p>
+                <a href="#resources">Ресурстарды көру ↗</a></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GRANT -->
+<section class="grant-section" id="grant">
+    <div class="grant-title">
+        <span class="eyebrow">02 / МЕМЛЕКЕТТІК ГРАНТ</span>
+        <h2>Грантқа түсу<br>жолындағы 4 қадам.</h2>
+        <p>Мемлекеттік білім беру гранты конкурсына қатысу
+        үшін қажетті негізгі кезеңдермен танысыңыз.</p>
+    </div>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <span>01</span>
+            <h3>ҰБТ тапсыру</h3>
+            <p>Түсу бағытына сәйкес емтихан тапсыру.</p>
+        </div>
+        <div class="timeline-item">
+            <span>02</span>
+            <h3>Бағыт таңдау</h3>
+            <p>Білім беру бағдарламасын анықтау.</p>
+        </div>
+        <div class="timeline-item">
+            <span>03</span>
+            <h3>Құжат дайындау</h3>
+            <p>Қажетті құжаттарды жинау.</p>
+        </div>
+        <div class="timeline-item">
+            <span>04</span>
+            <h3>Конкурсқа қатысу</h3>
+            <p>Грант конкурсына өтініш беру.</p>
+        </div>
+    </div>
+    <a href="https://egov.kz/" target="_blank" class="light-link">
+        Ресми ақпаратты қарау ↗
+    </a>
+</section>
+
+<!-- UNIVERSITIES -->
+<section class="section" id="universities">
+    <div class="section-heading">
+        <span class="eyebrow">03 / ЖОҒАРЫ ОҚУ ОРЫНДАРЫ</span>
+        <h2>Өз университетіңді<br>таңда.</h2>
+    </div>
+
+    <div class="university-list">
+        <article class="university-item">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=700"
+                 alt="Университет ғимараты">
+            <div><span>01 / ЖОО</span>
+                <h3 href="univer.html" style="font-family: 'Manrope', sans-serif;">Университеттер</h3>
+                <p>Қазақстандағы жоғары оқу орындарымен танысу.</p></div>
+            <span class="arrow">↗</span>
+        </article>
+        <article class="university-item">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=700"
+                 alt="Кітапхана">
+            <div><span>02 / БАҒЫТ</span>
+                <h3 href="mamandyk.html" style="font-family: 'Manrope', sans-serif;">Мамандықтар</h3>
+                <p>Білім беру бағдарламалары мен оқу бағыттарын зерттеу.</p></div>
+            <span class="arrow">↗</span>
+        </article>
+        <article class="university-item">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700"
+                 alt="Студенттер">
+            <div><span>03 / ҚАБЫЛДАУ</span>
+                <h3 href="kabyldau.html" style="font-family: 'Manrope', sans-serif;">Қабылдау комиссиясы</h3>
+                <p>Құжат тапсыру және қабылдау талаптары туралы ақпарат.</p></div>
+            <span class="arrow">↗</span>
+        </article>
+    </div>
+</section>
+
+<!-- RESOURCES -->
+<section class="resources-section" id="resources">
+    <div class="resource-heading">
+        <span class="eyebrow">04 / ПАЙДАЛЫ СІЛТЕМЕЛЕР</span>
+        <h2>Сенімді ақпарат<br>көздері.</h2>
+    </div>
+
+    <div class="resource-list">
+        <a href="https://testcenter.kz/" target="_blank">
+            <span>01</span><strong>Ұлттық тестілеу орталығы</strong><span>↗</span>
         </a>
+        <a href="https://egov.kz/" target="_blank">
+            <span>02</span><strong>Электрондық үкімет</strong><span>↗</span>
+        </a>
+        <a href="https://www.gov.kz/memleket/entities/sci?lang=kk" target="_blank">
+            <span>03</span><strong>Ғылым және жоғары білім министрлігі</strong><span>↗</span>
+        </a>
+    </div>
+</section>
 
-        <nav class="main-nav">
-            <button class="nav-link active"
-                data-action="home" data-i18n="navHome">
-                Басты бет
-            </button>
+<!-- CONTACT -->
+<section class="contact-section">
+    <div>
+        <span class="eyebrow">БАЙЛАНЫС</span>
+        <h2>Сұрағың бар ма?</h2>
+        <p>Өз сұрағыңды немесе ұсынысыңды қалдыр.</p>
+    </div>
+    <form id="contactForm">
+        <input type="text" placeholder="Атың" required>
+        <input type="email" placeholder="Электрондық пошта" required>
+        <textarea placeholder="Хабарламаң..." required></textarea>
+        <button type="submit" class="black-btn">Жіберу ↗</button>
+    </form>
+</section>
+</main>
 
-            <button class="nav-link"
-                data-action="tests" data-i18n="navTests">
-                Тесттер
-            </button>
+<footer>
+    <a href="#home" class="logo">KУ<span>.</span></a>
+    <p>Колледжден университетке — болашағыңа жаңа қадам.</p>
+</footer>
 
-            <button class="nav-link"
-                data-action="admin" data-i18n="navAdmin">
-                Басқару
-            </button>
-        </nav>
-
-        <button id="langBtn" class="lang-btn">
-            RU
-        </button>
-    </header>
-
-    <main id="app" class="container" aria-live="polite">
-    </main>
-
-    <footer class="footer">
-        <span>© <span id="year"></span> Q-Test</span>
-        <span data-i18n="footer">
-            Біліміңді тексер — өзіңді дамыт!
-        </span>
-    </footer>
-
+<script src="script.js"></script>
 </body>
 </html>

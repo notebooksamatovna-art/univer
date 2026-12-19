@@ -1,0 +1,220 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<section class="admission-page">
+  <div class="admission-header">
+    <span class="admission-label">ТАЛАПКЕРЛЕРГЕ АРНАЛҒАН</span>
+    <h2>Қабылдау комиссиясы</h2>
+    <p>Университетке түсуге қажетті ақпарат пен қабылдау талаптары</p>
+  </div>
+
+  <div class="admission-grid">
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Қажетті құжаттар</h3>
+        <p>Оқуға түсу үшін талап етілетін негізгі құжаттар тізімі:</p>
+        <ul>
+          <li>Жеке куәлік көшірмесі</li>
+          <li>Білім туралы аттестат немесе диплом</li>
+          <li>ҰБТ сертификаты</li>
+          <li>3×4 фотосурет</li>
+          <li>Медициналық анықтама</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Қабылдау талаптары</h3>
+        <p>Жоғары оқу орнына түсу кезінде ескерілетін негізгі талаптар:</p>
+        <ul>
+          <li>ҰБТ нәтижесінің болуы</li>
+          <li>Таңдалған мамандыққа сәйкес бейіндік пәндер</li>
+          <li>Белгіленген шекті балды жинау</li>
+          <li>Құжаттарды уақытында тапсыру</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Құжат қабылдау мерзімі</h3>
+        <p>Құжаттарды қабылдау мерзімі университеттің бекіткен күнтізбесіне сәйкес жүргізіледі.</p>
+        <ul>
+          <li>Қабылдау науқанының басталуы</li>
+          <li>Құжаттарды тіркеу</li>
+          <li>Грант конкурсына қатысу</li>
+          <li>Оқуға қабылдау туралы бұйрық</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="admission-card">
+      <div class="admission-content">
+        <h3>Грант конкурсы</h3>
+        <p>Мемлекеттік білім беру гранты негізінде оқуға түсу мүмкіндіктері:</p>
+        <ul>
+          <li>Грант конкурсына өтініш беру</li>
+          <li>Бейіндік пәндерді таңдау</li>
+          <li>Конкурс нәтижелерін бақылау</li>
+          <li>Грант иегерлерінің тізімімен танысу</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="admission-footer">
+    <strong>Маңызды ақпарат</strong>
+    <p>Қабылдау талаптары, құжаттар тізімі және мерзімдері әр университетте әртүрлі болуы мүмкін. Нақты ақпаратты таңдаған оқу орнының ресми сайтынан тексеріңіз.</p>
+  </div>
+</section>
+
+<style>
+.admission-page,
+.admission-page * {
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif !important;
+}
+
+.admission-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 24px;
+  color: #172b46;
+}
+
+.admission-header {
+  background: linear-gradient(120deg, #142b49, #285d86);
+  padding: 42px 38px;
+  border-radius: 16px;
+  color: #fff;
+  margin-bottom: 28px;
+}
+
+.admission-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #c5d9e9;
+}
+
+.admission-header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 13px 0 8px;
+  color: #fff;
+}
+
+.admission-header p {
+  font-size: 15px;
+  color: #e0eaf2;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.admission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.admission-card {
+  display: flex;
+  gap: 18px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e6ebf0;
+  border-radius: 13px;
+  transition: 0.25s ease;
+}
+
+.admission-card:hover {
+  border-color: #b9ccdc;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(20, 43, 73, 0.06);
+}
+
+.admission-icon {
+  min-width: 48px;
+  height: 48px;
+  border-radius: 11px;
+  background: #edf4fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.admission-content h3 {
+  font-size: 17px;
+  font-weight: 800;
+  margin: 3px 0 10px;
+  color: #172b46;
+}
+
+.admission-content p,
+.admission-content li {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #64748b;
+}
+
+.admission-content p {
+  margin: 0 0 10px;
+}
+
+.admission-content ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.admission-content li {
+  padding: 2px 0;
+}
+
+.admission-footer {
+  margin-top: 22px;
+  padding: 22px 25px;
+  background: #edf4f9;
+  border-radius: 12px;
+}
+
+.admission-footer strong {
+  font-size: 15px;
+  color: #245579;
+}
+
+.admission-footer p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #52677b;
+  margin: 7px 0 0;
+}
+
+@media (max-width: 750px) {
+  .admission-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .admission-page {
+    padding: 25px 15px;
+  }
+
+  .admission-header {
+    padding: 30px 23px;
+  }
+
+  .admission-header h2 {
+    font-size: 25px;
+  }
+
+  .admission-card {
+    padding: 20px 16px;
+    gap: 13px;
+  }
+}
+</style>
