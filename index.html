@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Q-Test — онлайн тестілеу платформасы">
+    <title>Q-Test — Онлайн тестілеу</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="topbar">
+        <a class="brand" href="#" data-action="home">
+            <span class="brand-mark">Q</span>
+            Q-Test
+        </a>
+
+        <nav class="main-nav">
+            <button class="nav-link active"
+                data-action="home" data-i18n="navHome">
+                Басты бет
+            </button>
+
+            <button class="nav-link"
+                data-action="tests" data-i18n="navTests">
+                Тесттер
+            </button>
+
+            <button class="nav-link"
+                data-action="admin" data-i18n="navAdmin">
+                Басқару
+            </button>
+        </nav>
+
+        <button id="langBtn" class="lang-btn">
+            RU
+        </button>
+    </header>
+
+    <main id="app" class="container" aria-live="polite">
+    </main>
+
+    <footer class="footer">
+        <span>© <span id="year"></span> Q-Test</span>
+        <span data-i18n="footer">
+            Біліміңді тексер — өзіңді дамыт!
+        </span>
+    </footer>
+
+</body>
+</html>
